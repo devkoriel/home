@@ -19,6 +19,6 @@
   },
   "homepage": "https://github.com/devkoriel/home#readme",
   "dependencies": {
-    "puppeteer": "^25.18.1"
+    "puppeteer": "^26.0.0"
   }
 }
